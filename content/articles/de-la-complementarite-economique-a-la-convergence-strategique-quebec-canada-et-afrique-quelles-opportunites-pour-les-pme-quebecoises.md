@@ -8,7 +8,7 @@ summary: " La problématique est la suivante : comment les PME québécoises
   opportunités d'affaires durables, au-delà du modèle transactionnel
   d'exportation de matières premières ? "
 author: Hassan Ahmat Djamaladine
-cover: /images/articles/cirs-conseil-inc.-image-illustrative.jpg
+cover: /images/articles/image.jpg
 draft: false
 ---
 **Introduction**
